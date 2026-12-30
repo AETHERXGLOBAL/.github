@@ -1,21 +1,22 @@
 # AETHER X GLOBAL · Public engineering portfolio
 
-**30 December 2026** · [ExecSurface](#execsurface) · [ReproCert](#reprocert) · [Governed Intelligence](#enterprise-rd) · [Research](#research)
+**30 December 2026** · [ExecSurface](#execsurface) · [ReproCert](#reprocert) · [Governed Intelligence](#enterprise-rd) · [Research](#research) · [Engineering activity](profile/ACTIVITY.md)
 
 ExecSurface and ReproCert are available for engineers to run today. Governed Intelligence is a research and development effort. The links below identify what each project supports, how we tested it and where its evidence stops.
 
-The release entries reflect the 30 December updates. The repository inventory and governance audit retain their original date of 9 October 2026.
+The repository list and release entries reflect 30 December 2026. The governance audit below records the controls observed on 9 October 2026.
 
 ## Verified public repository set
 
-The October inventory identified the four repositories below. The two product entries reflect the 30 December releases.
+The five public repositories include two developer tools, a research reference, a record of external contributions and the organization profile.
 
 | Repository | Classification | Current public state | Canonical boundary |
 |---|---|---|---|
 | [`execsurface`](https://github.com/AETHERXGLOBAL/execsurface) | **SUPPORTED PRODUCT** | **Stable v1.0.1 — internally qualified, bounded support** | Linux x86_64; native ptrace reference observer; bounded execution-surface drift semantics |
 | [`reprocert`](https://github.com/AETHERXGLOBAL/reprocert) | **SUPPORTED PRODUCT** | **Stable v1.1.0 — published and public-consumer qualified** | Exact PyPI 1.1.0, protected `@v1` Action, tested Python 3.11–3.14 on GitHub-hosted Ubuntu, Windows and macOS; bounded integrity semantics |
 | [`aether-x-governed-intelligence`](https://github.com/AETHERXGLOBAL/aether-x-governed-intelligence) | **ENTERPRISE R&D / CONTROLLED TECHNOLOGY SHOWCASE** | **R&D · pre-production evaluation** | Non-confidential public technology surface; not a public production runtime or supported SDK |
-| [`.github`](https://github.com/AETHERXGLOBAL/.github) | **ORGANIZATION SURFACE** | Company profile / public portfolio navigation | Presentation and public maturity map; not a product repository |
+| [`aether-x-open-contributions`](https://github.com/AETHERXGLOBAL/aether-x-open-contributions) | **ENGINEERING RECORDS** | Public contributions, reproductions and upstream outcomes | Credit follows the linked project records. Participation alone does not establish endorsement or product adoption. |
+| [`.github`](https://github.com/AETHERXGLOBAL/.github) | **ORGANIZATION SURFACE** | Company profile and [engineering activity](profile/ACTIVITY.md) | Public metadata only. Tool merges and external participation are separate measures. |
 
 Private repositories, unpublished research, internal product architecture and controlled engineering evidence are intentionally outside this public-repository table.
 
@@ -109,6 +110,7 @@ Public repositories should use one of these maturity labels unless a more specif
 - **R&D / PRE-PRODUCTION** — implemented or evaluated technology not yet represented as a supported production product;
 - **RESEARCH** — scientific or technical investigation with explicit evidence and publication boundaries;
 - **ARCHIVE / HISTORICAL** — retained provenance or superseded material not presented as current operating state;
+- **ENGINEERING RECORDS** — public contributions and their documented outcomes.
 - **ORGANIZATION SURFACE** — company/profile/navigation material, not a product.
 
 When two documents disagree, the current repository-specific status authority and immutable release evidence take precedence over older milestone, roadmap or marketing text.
