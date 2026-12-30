@@ -1,97 +1,98 @@
-<p align="center">
-  <img src="./assets/aether-x-premium-banner.png" alt="AETHER X GLOBAL — official organization banner" width="100%" />
-</p>
-
-<h1 align="center">AETHER X GLOBAL</h1>
-
-<h2 align="center">Verifiable Autonomous Intelligence Infrastructure</h2>
-
-<p align="center"><strong>Authority before action. Evidence through execution. Verification across change.</strong></p>
+<a href="https://www.aetherxglobal.com/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/foundations-mobile.webp">
+    <img src="./assets/foundations.webp" width="100%" alt="AETHER X GLOBAL — Foundations for future intelligence.">
+  </picture>
+</a>
 
 <p align="center">
-  We are a research-led technology company advancing the infrastructure needed to make consequential AI-driven workflows <strong>governable, observable and independently checkable</strong>.
+  <a href="https://www.aetherxglobal.com/company/"><strong>Company</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.aetherxglobal.com/infrastructure/"><strong>Infrastructure</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.aetherxglobal.com/projects/"><strong>Projects</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.aetherxglobal.com/collaborate/"><strong>Collaborate</strong></a>
 </p>
+
+**When an AI model changes, which skills survive the upgrade?**
+
+At **AETHER X GLOBAL**, we build infrastructure that helps AI agents carry knowledge and tested skills across generations of models. Our open-source tools let engineers compare two software runs and share the evidence behind a result.
+
+## Developer tools
 
 <p align="center">
-  <a href="https://aetherxglobal.com">Website</a> ·
-  <a href="../STRATEGIC_DIRECTION_2026_2028.md">Strategic direction</a> ·
-  <a href="../PUBLIC_PORTFOLIO_STATUS.md">Product maturity &amp; evidence</a> ·
-  <a href="../RESEARCH_PUBLICATIONS.md">Public research</a>
+  <a href="https://github.com/AETHERXGLOBAL/execsurface"><img width="49%" src="./assets/execsurface.webp" alt="ExecSurface — Compare Linux runs"></a>
+  <a href="https://github.com/AETHERXGLOBAL/reprocert"><img width="49%" src="./assets/reprocert.webp" alt="ReproCert — Verify run evidence"></a>
 </p>
 
----
+**ExecSurface** · Did the update start a new process? Compare observed process, file and network activity on Linux x86_64 with native `ptrace`. [Quickstart](https://github.com/AETHERXGLOBAL/execsurface/blob/main/docs/QUICKSTART_5_MIN.md) · [Try your own command](https://github.com/AETHERXGLOBAL/execsurface/issues/118)
 
-## The problem we are working to solve
+**ReproCert** · Can a colleague verify a failed test? Package the command, checks, evidence and result in a machine-readable certificate. [Quickstart](https://github.com/AETHERXGLOBAL/reprocert/blob/main/docs/QUICKSTART_5_MIN.md) · [Try it with pytest](https://github.com/AETHERXGLOBAL/reprocert/issues/7) · [Share a result](https://github.com/AETHERXGLOBAL/reprocert/issues/17)
 
-Autonomous AI can recommend and initiate real-world actions. For consequential workflows, the hard question is not simply **what the model said**. It is:
+[Replay a release check](https://github.com/AETHERXGLOBAL/execsurface/tree/9cd07979c8558292abf533df711a6f3b9bf04dac/evidence/public-1.0.1-20261230/paired) · [Releases and limitations](../PUBLIC_PORTFOLIO_STATUS.md)
 
-> **Was this action authorized, were the declared obligations preserved as the workflow changed, and what independent evidence supports the observed outcome?**
+<sub>Keep the first result, even if setup fails. Remove private details before sharing.</sub>
 
-Our strategic specialization is **Verifiable Autonomous Intelligence Infrastructure**: research and engineering toward explicit authority boundaries, contract-preserving workflow changes, observed runtime behavior and reproducible technical evidence.
+## Engineering activity
 
-This is an **engineering and research direction**, not a claim that arbitrary AI agents are formally verified, universally safe, commercially deployed or protected by an already integrated AETHER X production platform.
+<a href="./ACTIVITY.md">
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/activity-mobile.svg">
+    <img src="./assets/activity.svg" width="100%" alt="Monthly merges across AETHER X GLOBAL, repository totals and public contributions to external projects. Follow the chart for accessible data tables.">
+  </picture>
+</a>
 
-## Four complementary technology pillars
+<sub>Daily snapshot of AETHER X GLOBAL’s GitHub repositories. Private activity appears only in aggregate. External contributions follow <a href="https://github.com/aetherxeg-source">Ahmed Younis</a>’s public GitHub record. <a href="./ACTIVITY.md">Explore the data and methodology →</a></sub>
 
-| Pillar | Technology | What it actually contributes | Maturity |
-|:--|:--|:--|:--|
-| **Governed execution** | [AETHER X Governed Intelligence](https://github.com/AETHERXGLOBAL/aether-x-governed-intelligence) | Public, controlled-disclosure reference surface for evidence, authority and bounded action | **Enterprise R&D / pre-production** |
-| **Workflow verification** | **AETHER Verify** | Controlled research into contract-preserving transformations of AI workflows, with explicit assumptions and counterexamples | **Restricted research; not a public production verifier** |
-| **Runtime observation** | [ExecSurface](https://github.com/AETHERXGLOBAL/execsurface) | Detects changes in observable process, filesystem and network execution behavior | **Stable v1.0.0**, documented Linux x86_64 / native `ptrace` scope |
-| **Reproducible evidence** | [ReproCert](https://github.com/AETHERXGLOBAL/reprocert) | Converts explicitly defined technical claims and checks into portable evidence-linked certificates | **Stable v1.0.0**, documented Python and CI scope |
+### Three changes worth examining
 
-**These are separate products and research efforts.** Their architectural complementarity does not establish an integrated production service, independent scientific validation, customer adoption or verified cross-runtime guarantees.
+**Apache DataFusion Ballista · Merged code**  
+The executor could discard its temporary directory during startup. Our [patch and regression test](https://github.com/apache/datafusion-ballista/pull/2775) keep the default directory private until shutdown and check that it is then removed.
 
-### Start with technology you can evaluate today
+**Cloudflare Workers SDK · Reproduction**  
+An ordinary redirect could trigger an unnecessary sign-in. We [reproduced the error](https://github.com/cloudflare/workers-sdk/issues/16755). Cloudflare [changed the SDK](https://github.com/cloudflare/workers-sdk/pull/17527) to check the destination host.
 
-**[ExecSurface — Runtime Behavior Verification](https://github.com/AETHERXGLOBAL/execsurface)**
+**Redis · Independent testing**  
+A stream consumer could disappear after replaying the append-only log. We [tested the case](https://github.com/redis/redis/pull/15930#issuecomment-6605978538) where the consumer claimed no entries. The [patch author credited two contributors](https://github.com/redis/redis/pull/15930#issuecomment-6663086469) for raising it.
 
-Observe how an accepted execution surface changes after a dependency, build or AI-assisted tooling update. Its verdict describes *observed drift within a defined policy*; it does not prove program safety or that the target command succeeded.
+[OpenAI Codex](https://github.com/openai/codex/issues/50299#issuecomment-5953229001) · [Microsoft TypeScript](https://github.com/microsoft/TypeScript/issues/65051#issuecomment-6518847399) · [OpenShell](https://github.com/ai-openshell/openshell/issues/4009#issuecomment-6015380839) · [in-toto](https://github.com/in-toto/attestation/issues/604#issuecomment-5949924701) · [More technical discussions](../EXTERNAL_TECHNICAL_ENGAGEMENT.md)
 
-[Five-minute start](https://github.com/AETHERXGLOBAL/execsurface/blob/main/docs/QUICKSTART_5_MIN.md) · [Current status](https://github.com/AETHERXGLOBAL/execsurface/blob/main/docs/STATUS.md)
+## Technology map
 
-**[ReproCert — Reproducible Technical Evidence](https://github.com/AETHERXGLOBAL/reprocert)**
+<a href="https://www.aetherxglobal.com/infrastructure/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/map-mobile.webp">
+    <img width="100%" src="./assets/map.webp" alt="Research in AX-ARC, AETHER Verify and Governed Intelligence. Proposed Agent Factory and AX-LIG. QUANTUM is in development.">
+  </picture>
+</a>
 
-Turn a test, benchmark or other explicit technical claim into a reproducible check and machine-readable certificate. Certificate integrity alone does not establish producer authenticity, source truth or scientific validity.
+Our [research center](https://www.aetherxglobal.com/projects/arc/) investigates scientific questions. [AETHER Verify](https://www.aetherxglobal.com/projects/verify/) studies whether a change to an AI workflow preserves a requirement such as approval before release. [Agent Factory](https://www.aetherxglobal.com/projects/agent-factory/) is our proposal for qualifying specialist skills.
 
-[Five-minute start](https://github.com/AETHERXGLOBAL/reprocert/blob/main/docs/QUICKSTART_5_MIN.md) · [Current status](https://github.com/AETHERXGLOBAL/reprocert/blob/main/docs/STATUS.md)
+We are developing [QUANTUM](https://www.aetherxglobal.com/projects/quantum/) for financial analysis, market intelligence and strategy testing. [AX-LIG](https://www.aetherxglobal.com/projects/lig/) is a proposed global AI legal advisory center for individuals and institutions.
 
----
+<p align="center">
+  <a href="https://github.com/AETHERXGLOBAL/aether-x-governed-intelligence"><img width="49%" src="./assets/governed-intelligence.webp" alt="Research — Governed Intelligence"></a>
+  <a href="https://github.com/AETHERXGLOBAL/aether-x-open-contributions"><img width="49%" src="./assets/open-contributions.webp" alt="Field notes — Open Contributions"></a>
+</p>
 
-## Research agenda
+## Scientific research
 
-We are investigating a focused question:
+<a href="./RESEARCH_PUBLICATIONS.md"><img width="100%" src="./assets/quantum-physics.webp" alt="Quantum physics — Two preprints by Ahmed Younis"></a>
 
-**Can an independent verifier detect when an AI workflow transformation fails to preserve specified authority, ordering or protected-effect obligations — and produce checkable evidence or a concrete counterexample?**
+- [What can two laboratories measure without exchanging messages?](https://arxiv.org/abs/2609.22181) · arXiv
+- [When do two qubits behave almost independently?](https://doi.org/10.5281/zenodo.22722830) · Zenodo
 
-The current AETHER Verify research remains deliberately bounded. General LLM correctness, unrestricted agent behavior, real-backend equivalence and universal safety are **not** established. Prior art in authorization, proof-carrying execution, attestation and translation validation is material; originality or superiority has **not** been established.
-
-Our broader research program also covers selected mathematics, computing, quantitative methods and scientific topics under separate evidence and disclosure rules.
-
-**Public research:** [arXiv:2609.22181](https://arxiv.org/abs/2609.22181) (quantum physics preprint; independent-researcher affiliation as recorded by arXiv). Public preprint **does not imply peer review or scientific verification**.
-
-[Research publication record](../RESEARCH_PUBLICATIONS.md)
-
-## Engineering participation
-
-We contribute technical analysis and proposals to external developer and standards conversations. Examples include:
-
-- [NVIDIA OpenShell — execution-generation safety](https://github.com/NVIDIA/OpenShell/issues/4009)
-- [OpenAI Codex — execution continuity](https://github.com/openai/codex/issues/50299)
-- [in-toto — provenance and execution-authority boundaries](https://github.com/in-toto/attestation/issues/604)
-
-Participation, acknowledgement or external issue fixes are **not** endorsements, partnerships or proof that our technology was adopted.
-
-[Evidence-backed engagement record](../EXTERNAL_TECHNICAL_ENGAGEMENT.md)
-
----
+[Publication records and original affiliations](./RESEARCH_PUBLICATIONS.md) · [Research collaboration](https://www.aetherxglobal.com/collaborate/)
 
 ## How we work
 
-`OUTPUT ≠ FACT` · `CAPABILITY ≠ AUTHORITY` · `EXECUTION COMPLETE ≠ VERIFIED OUTCOME`
+<a href="https://www.aetherxglobal.com/model/"><img width="100%" src="./assets/operating-model.webp" alt="Our launch model — One founder. A company run by AI."></a>
 
-We distinguish reproducible observations from assumptions; preserve negative results; make limits explicit; and test claims against relevant prior work. We prefer interoperable, narrowly scoped technology with independently checkable outcomes over unsupported platform claims.
+In our [launch model](https://www.aetherxglobal.com/model/), **[Ahmed Younis](https://www.aetherxglobal.com/founder/), Founder and Chairman**, is the company’s only human. He sets strategy and has final authority. Specialist AI agents run daily operations within their mandates. A separate reviewer checks the evidence and brings unresolved questions back to the founder.
 
-**For engineering evaluation and collaboration:** [aetherxglobal.com](https://aetherxglobal.com) · [Public portfolio and licensing boundaries](../PUBLIC_PORTFOLIO_STATUS.md)
+---
 
-<sub>AETHER X GLOBAL is currently under formation. Product, research and commercial maturity are project-specific. This profile states our strategic specialization and does not itself authorize public SDK releases, live autonomous execution or production use.</sub>
+<p align="center">
+  <a href="https://www.aetherxglobal.com/">Website</a> &nbsp; · &nbsp;
+  <a href="https://www.aetherxglobal.com/ar/">Arabic edition</a> &nbsp; · &nbsp;
+  <a href="https://www.aetherxglobal.com/fields/">Our fields</a> &nbsp; · &nbsp;
+  <a href="https://www.aetherxglobal.com/contact/">Contact</a>
+</p>
