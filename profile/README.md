@@ -94,4 +94,4 @@ We distinguish reproducible observations from assumptions; preserve negative res
 
 **For engineering evaluation and collaboration:** [aetherxglobal.com](https://aetherxglobal.com) · [Public portfolio and licensing boundaries](../PUBLIC_PORTFOLIO_STATUS.md)
 
-<sub>AETHER X GLOBAL is currently under formation. Product, research and commercial maturity are project-specific. This profile states our strategic specialization and does not itself authorize public SDK releases, live autonomous execution or production use.</sub>
+<sub>Product, research and commercial maturity are project-specific. This profile states our strategic specialization and does not itself authorize public SDK releases, live autonomous execution or production use.</sub>
