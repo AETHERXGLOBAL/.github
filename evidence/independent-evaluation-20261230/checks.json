@@ -1,0 +1,61 @@
+{
+  "repo_full_name": "AETHERXGLOBAL/.github",
+  "sha": "206031dd155e0c63c7bab3c3fabb5b2d750dc1ca",
+  "event": "pull_request",
+  "runs": [
+    {
+      "id": 52721700470,
+      "name": "AETHER Profile Read-Only CI",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AETHERXGLOBAL/.github/actions/runs/52721700470",
+      "jobs": [
+        {
+          "name": "baseline-config-smoke",
+          "id": 163168832899,
+          "status": "completed",
+          "result": "success"
+        },
+        {
+          "name": "pinned-pr29-regression",
+          "id": 163168835552,
+          "status": "completed",
+          "result": "skipped"
+        }
+      ]
+    }
+  ],
+  "native": [
+    {
+      "name": "CodeQL",
+      "id": 163169125272,
+      "status": "completed",
+      "result": "success"
+    },
+    {
+      "name": "pinned-pr29-regression",
+      "id": 163168835552,
+      "status": "completed",
+      "result": "skipped"
+    },
+    {
+      "name": "baseline-config-smoke",
+      "id": 163168832899,
+      "status": "completed",
+      "result": "success"
+    },
+    {
+      "name": "Analyze (python)",
+      "id": 163168824288,
+      "status": "completed",
+      "result": "success"
+    },
+    {
+      "name": "Analyze (actions)",
+      "id": 163168823559,
+      "status": "completed",
+      "result": "success"
+    }
+  ],
+  "good": true
+}

@@ -1,0 +1,6 @@
+{
+  "interpreter": "Python 3.12",
+  "command": "python3 profile-check.py /path/to/reviewed-checkout",
+  "exit": 0,
+  "stdout": "PASS execsurface 1.0.1 trial, status and release targets\nPASS reprocert 1.1.0 trial, status and release targets\nPASS paired evidence, historical boundary and reporting routes\n"
+}
