@@ -61,4 +61,4 @@ Failure to differentiate against credible prior art, lack of sound verification 
 
 ---
 
-*AETHER X GLOBAL — currently under formation. Strategic direction is subject to evidence-based review and explicit founder decisions.*
+*Strategic direction is subject to evidence-based review and explicit founder decisions.*
