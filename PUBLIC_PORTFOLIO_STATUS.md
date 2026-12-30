@@ -1,6 +1,7 @@
 # AETHER X GLOBAL — Public GitHub Portfolio Status
 
-Date: 2026-10-09
+Product release update · 30 December 2026  
+Portfolio inventory and governance snapshot · 9 October 2026
 Scope: public repositories owned by `AETHERXGLOBAL`
 
 ## Purpose
@@ -19,12 +20,12 @@ It prevents three common errors:
 
 ## Verified public repository set
 
-At this audit point, the organization exposes four public repositories.
+The October inventory identified the four repositories below. The two product entries reflect the 30 December releases.
 
 | Repository | Classification | Current public state | Canonical boundary |
 |---|---|---|---|
-| [`execsurface`](https://github.com/AETHERXGLOBAL/execsurface) | **SUPPORTED PRODUCT** | **Stable v1.0.0 — internally qualified, bounded support** | Linux x86_64; native ptrace reference observer; bounded execution-surface drift semantics |
-| [`reprocert`](https://github.com/AETHERXGLOBAL/reprocert) | **SUPPORTED PRODUCT** | **Stable v1.0.0 — published and public-consumer qualified** | Exact PyPI 1.0.0, protected `@v1` Action, tested Python 3.11–3.14 on GitHub-hosted Ubuntu, Windows and macOS; bounded integrity semantics |
+| [`execsurface`](https://github.com/AETHERXGLOBAL/execsurface) | **SUPPORTED PRODUCT** | **Stable v1.0.1 — internally qualified, bounded support** | Linux x86_64; native ptrace reference observer; bounded execution-surface drift semantics |
+| [`reprocert`](https://github.com/AETHERXGLOBAL/reprocert) | **SUPPORTED PRODUCT** | **Stable v1.1.0 — published and public-consumer qualified** | Exact PyPI 1.1.0, protected `@v1` Action, tested Python 3.11–3.14 on GitHub-hosted Ubuntu, Windows and macOS; bounded integrity semantics |
 | [`aether-x-governed-intelligence`](https://github.com/AETHERXGLOBAL/aether-x-governed-intelligence) | **ENTERPRISE R&D / CONTROLLED TECHNOLOGY SHOWCASE** | **R&D · pre-production evaluation** | Non-confidential public technology surface; not a public production runtime or supported SDK |
 | [`.github`](https://github.com/AETHERXGLOBAL/.github) | **ORGANIZATION SURFACE** | Company profile / public portfolio navigation | Presentation and public maturity map; not a product repository |
 
@@ -36,11 +37,9 @@ Private repositories, unpublished research, internal product architecture and co
 
 ExecSurface is a runtime behavioral-integrity and verification layer for execution-surface drift.
 
-Current qualified state:
+[Stable release 1.0.1](https://github.com/AETHERXGLOBAL/execsurface/releases/tag/v1.0.1) · [crates.io](https://crates.io/crates/execsurface/1.0.1) · [Release evidence](https://github.com/AETHERXGLOBAL/execsurface/tree/9cd07979c8558292abf533df711a6f3b9bf04dac/evidence/public-1.0.1-20261230) · [Independent evaluation](https://github.com/AETHERXGLOBAL/execsurface/issues/118)
 
-`V1_0_0_STABLE_INTERNALLY_QUALIFIED — LINUX_X86_64_PTRACE`
-
-Public installation/distribution surfaces include crates.io, the stable GitHub Release `v1.0.0`, immutable Action pin `@v1.0.0`, and the moving stable GitHub Action channel `@v1`.
+Support covers Linux x86_64 with native `ptrace`. The exact Action pin is `AETHERXGLOBAL/execsurface@v1.0.1`. The moving `@v1` tag pointed to the same source at closeout. An anonymous temporary file can still leave the observer unable to establish a usable baseline. The CLI now explains that error.
 
 Important boundary: `ExecSurface: PASS` means no policy-relevant observed execution-surface drift under the selected baseline/policy. It does not prove that the wrapped target command succeeded or that software is safe.
 
@@ -50,13 +49,9 @@ Current authority: [`execsurface/docs/STATUS.md`](https://github.com/AETHERXGLOB
 
 ReproCert turns an explicit technical claim, exact command, evidence and checks into a machine-readable certificate with an explicit verdict.
 
-Current qualified state:
+[Stable release 1.1.0](https://github.com/AETHERXGLOBAL/reprocert/releases/tag/v1.1.0) · [PyPI package](https://pypi.org/project/aetherx-reprocert/1.1.0/) · [Release evidence](https://github.com/AETHERXGLOBAL/reprocert/tree/3a7fb40c63546dfe55c4ec0a5f98f4e7671c7331/evidence/public-1.1.0-20261230) · [Independent evaluation](https://github.com/AETHERXGLOBAL/reprocert/issues/7)
 
-`REPROCERT_V1_0_0_PUBLIC_STABLE_QUALIFIED_WITH_DECLARED_LIMITATIONS`
-
-Current public surfaces: [PyPI `aetherx-reprocert==1.0.0`](https://pypi.org/project/aetherx-reprocert/1.0.0/), immutable [GitHub Release `v1.0.0`](https://github.com/AETHERXGLOBAL/reprocert/releases/tag/v1.0.0), and protected `AETHERXGLOBAL/reprocert@v1` GitHub Action channel. The historical Alpha `0.2.2a1` and protected `@v0.2` rollback line remain preserved.
-
-Evidence: [exact release and PyPI publication](https://github.com/AETHERXGLOBAL/reprocert/actions/runs/37844876488) and [public PyPI/Action consumer matrix — 14/14 SUCCESS](https://github.com/AETHERXGLOBAL/reprocert/actions/runs/37846420495). Internal/public self-qualification is **not** independent third-party adoption.
+Declared run outputs use a fresh directory. Existing static inputs retain their previous meaning. The [consumer checks](https://github.com/AETHERXGLOBAL/reprocert/actions/runs/52706775038) covered the public wheel on Ubuntu, Windows and macOS with Python 3.11 through 3.14. The stable Action branch `AETHERXGLOBAL/reprocert@v1` pointed to the 1.1.0 release at closeout.
 
 Important boundary: certificate integrity does not by itself authenticate the producer, prove evidence-source truth, establish scientific validity or constitute security certification.
 
@@ -82,7 +77,7 @@ AETHER X Research remains primarily private and evidence-controlled. Public rese
 
 A public preprint or DOI is a public research artifact; it is not equivalent to peer review, independent verification, product readiness or customer adoption.
 
-## Repository-governance audit
+## Repository-governance audit · 9 October 2026 snapshot
 
 Repository-level change control is active on both supported public products, including immutable releases and ReproCert's protected movable stable channel. Public portfolio metadata is separately maintained through protected change review.
 
@@ -91,7 +86,7 @@ Verified at this audit point:
 | Repository / ref | Protection state | Tracking |
 |---|---|---|
 | `execsurface/main` | **PROTECTED** | Active ruleset `Protect main`; `execsurface#133` closed completed |
-| `execsurface/v1.*` exact release tags | **PROTECTED IMMUTABLE RELEASE TAGS** | Active no-bypass tag ruleset blocks update and deletion; `v1.0.0` is the current stable immutable release |
+| `execsurface/v1.*` exact release tags | **PROTECTED IMMUTABLE RELEASE TAGS** | Active no-bypass tag ruleset blocks update and deletion; `v1.0.0` was the stable immutable release at that audit |
 | `reprocert/main` | **PROTECTED** | Active ruleset `Protect main` |
 | `reprocert/v0.2.2a1` | **PROTECTED RELEASE TAG** | Update and deletion blocked |
 | `reprocert/v1.0.0` exact stable tag | **PROTECTED IMMUTABLE RELEASE TAG** | Active no-bypass ruleset #24747076 covering `refs/tags/v1.*` |
@@ -109,6 +104,8 @@ The public Governed Intelligence repository is not the proprietary core implemen
 Repository protection is a governance control. It does not retroactively change the technical qualification evidence for already-published release artifacts.
 
 ## External-adoption boundary
+
+In an [internal replay](https://github.com/AETHERXGLOBAL/execsurface/tree/9cd07979c8558292abf533df711a6f3b9bf04dac/evidence/public-1.0.1-20261230/paired), ReproCert checked an extract of the ExecSurface registry job. The complete eight-package record passed. Removing one row produced FAIL. Keeping only a prior positive report without a fresh output produced INCONCLUSIVE. All three certificates verified against their own evidence. The hosted registry job downloaded the archives. The replay used its recorded results.
 
 AETHER X does not count its own tests, synthetic fixtures, package publication, downloads, stars, outreach or internally controlled integrations as independent adoption.
 

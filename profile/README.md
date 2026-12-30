@@ -21,6 +21,16 @@
 
 ---
 
+## Try one of our open-source tools
+
+**Your tests passed. Did they start a new process?** [Try ExecSurface 1.0.1 on a Linux command](https://github.com/AETHERXGLOBAL/execsurface/issues/118). Learn a baseline, run the same check twice, then introduce a harmless helper. See whether the report catches it.
+
+**A test failed. Can you still verify the record?** [Try ReproCert 1.1.0 with pytest](https://github.com/AETHERXGLOBAL/reprocert/issues/7). Check the certificate, change a copy of the recorded report and verify again.
+
+[Replay a real release record](https://github.com/AETHERXGLOBAL/execsurface/tree/9cd07979c8558292abf533df711a6f3b9bf04dac/evidence/public-1.0.1-20261230/paired) · [Report an ExecSurface result](https://github.com/AETHERXGLOBAL/execsurface/issues/118) · [Report a ReproCert result](https://github.com/AETHERXGLOBAL/reprocert/issues/17)
+
+Please preserve your first result before troubleshooting. A setup failure or a reason to keep your existing workflow is useful. Share only redacted details.
+
 ## The problem we are working to solve
 
 Autonomous AI can recommend and initiate real-world actions. For consequential workflows, the hard question is not simply **what the model said**. It is:
@@ -37,8 +47,8 @@ This is an **engineering and research direction**, not a claim that arbitrary AI
 |:--|:--|:--|:--|
 | **Governed execution** | [AETHER X Governed Intelligence](https://github.com/AETHERXGLOBAL/aether-x-governed-intelligence) | Public, controlled-disclosure reference surface for evidence, authority and bounded action | **Enterprise R&D / pre-production** |
 | **Workflow verification** | **AETHER Verify** | Controlled research into contract-preserving transformations of AI workflows, with explicit assumptions and counterexamples | **Restricted research; not a public production verifier** |
-| **Runtime observation** | [ExecSurface](https://github.com/AETHERXGLOBAL/execsurface) | Detects changes in observable process, filesystem and network execution behavior | **Stable v1.0.0**, documented Linux x86_64 / native `ptrace` scope |
-| **Reproducible evidence** | [ReproCert](https://github.com/AETHERXGLOBAL/reprocert) | Converts explicitly defined technical claims and checks into portable evidence-linked certificates | **Stable v1.0.0**, documented Python and CI scope |
+| **Runtime observation** | [ExecSurface](https://github.com/AETHERXGLOBAL/execsurface) | Detects changes in observable process, filesystem and network execution behavior | **Stable v1.0.1**, documented Linux x86_64 / native `ptrace` scope |
+| **Reproducible evidence** | [ReproCert](https://github.com/AETHERXGLOBAL/reprocert) | Converts explicitly defined technical claims and checks into portable evidence-linked certificates | **Stable v1.1.0**, documented Python and CI scope |
 
 **These are separate products and research efforts.** Their architectural complementarity does not establish an integrated production service, independent scientific validation, customer adoption or verified cross-runtime guarantees.
 
