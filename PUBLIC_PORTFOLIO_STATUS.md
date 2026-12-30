@@ -8,7 +8,7 @@ The repository list and release entries reflect 30 December 2026. The governance
 
 ## Verified public repository set
 
-The five public repositories include two developer tools, a research reference, a record of external contributions and the organization profile.
+Five original public repositories cover two developer tools, a research reference, a record of external contributions and the organization profile. The [daily dashboard](profile/ACTIVITY.md) also counts public forks, including [DataFusion Ballista](https://github.com/AETHERXGLOBAL/datafusion-ballista). The [upstream project](https://github.com/apache/datafusion-ballista) maintains the original software.
 
 | Repository | Classification | Current public state | Canonical boundary |
 |---|---|---|---|
@@ -16,7 +16,7 @@ The five public repositories include two developer tools, a research reference, 
 | [`reprocert`](https://github.com/AETHERXGLOBAL/reprocert) | **SUPPORTED PRODUCT** | **Stable v1.1.0 — published and public-consumer qualified** | Exact PyPI 1.1.0, protected `@v1` Action, tested Python 3.11–3.14 on GitHub-hosted Ubuntu, Windows and macOS; bounded integrity semantics |
 | [`aether-x-governed-intelligence`](https://github.com/AETHERXGLOBAL/aether-x-governed-intelligence) | **ENTERPRISE R&D / CONTROLLED TECHNOLOGY SHOWCASE** | **R&D · pre-production evaluation** | Non-confidential public technology surface; not a public production runtime or supported SDK |
 | [`aether-x-open-contributions`](https://github.com/AETHERXGLOBAL/aether-x-open-contributions) | **ENGINEERING RECORDS** | Public contributions, reproductions and upstream outcomes | Credit follows the linked project records. Participation alone does not establish endorsement or product adoption. |
-| [`.github`](https://github.com/AETHERXGLOBAL/.github) | **ORGANIZATION SURFACE** | Company profile and [engineering activity](profile/ACTIVITY.md) | Public metadata only. Tool merges and external participation are separate measures. |
+| [`.github`](https://github.com/AETHERXGLOBAL/.github) | **ORGANIZATION SURFACE** | Company profile and [engineering activity](profile/ACTIVITY.md) | The dashboard reports organization totals and external participation separately. Private activity appears only in aggregate. |
 
 Private repositories, unpublished research, internal product architecture and controlled engineering evidence are intentionally outside this public-repository table.
 

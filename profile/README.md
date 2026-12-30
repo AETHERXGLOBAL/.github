@@ -31,16 +31,16 @@ At **AETHER X GLOBAL**, we build infrastructure that helps AI agents carry knowl
 
 <sub>Keep the first result, even if setup fails. Remove private details before sharing.</sub>
 
-## Engineering in the open
+## Engineering activity
 
 <a href="./ACTIVITY.md">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/activity-mobile.svg">
-    <img src="./assets/activity.svg" width="100%" alt="Monthly merges in ExecSurface and ReproCert, participation in six external projects, and external pull request outcomes. Open the data tables for exact figures.">
+    <img src="./assets/activity.svg" width="100%" alt="Monthly merges across AETHER X GLOBAL, repository totals and public contributions to external projects. Follow the chart for accessible data tables.">
   </picture>
 </a>
 
-<sub>Tool merges include all contributors. External activity tracks <a href="https://github.com/aetherxeg-source">Ahmed Younis</a>. A thread can also be a pull request. <a href="./ACTIVITY.md">Data, dates and counting method</a></sub>
+<sub>Daily snapshot of AETHER X GLOBAL’s GitHub repositories. Private activity appears only in aggregate. External contributions follow <a href="https://github.com/aetherxeg-source">Ahmed Younis</a>’s public GitHub record. <a href="./ACTIVITY.md">Explore the data and methodology →</a></sub>
 
 ### Three changes worth examining
 
