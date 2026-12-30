@@ -1,6 +1,6 @@
 # AETHER X GLOBAL — Strategic Technology Direction, 2026–2028
 
-**Current strategic specialization:** **Verifiable Autonomous Intelligence Infrastructure**  
+**Engineering focus:** **Verifiable Autonomous Intelligence Infrastructure**  
 **Founder-directed public positioning update:** 7 November 2026  
 **Prior public direction:** Governed & Verifiable Intelligence, adopted 20 October 2026  
 **Scope:** Corporate technology specialization and research priority; does not replace the broader company identity or any binding corporate/project governance source.  
@@ -28,8 +28,8 @@ This question is deliberately narrower than proving arbitrary LLM outputs correc
 |:--|:--|:--|
 | [AETHER X Governed Intelligence](https://github.com/AETHERXGLOBAL/aether-x-governed-intelligence) | Public enterprise R&D and architectural entry point | Pre-production controlled-disclosure reference; no supported public production runtime |
 | **AETHER Verify** | Independent verification research for restricted workflow transformations | Bounded formal research; not general agent verification or verified real-backend equivalence |
-| [ExecSurface](https://github.com/AETHERXGLOBAL/execsurface) | Independent runtime behavior-observation product | Stable v1.0.0 within documented Linux x86_64/native `ptrace` scope; drift does not establish command success or safety |
-| [ReproCert](https://github.com/AETHERXGLOBAL/reprocert) | Independent reproducible-claim evidence product | Stable v1.0.0 within its documented contract; integrity alone does not prove evidence-source truth |
+| [ExecSurface](https://github.com/AETHERXGLOBAL/execsurface) | Independent runtime behavior-observation product | [Release history](https://github.com/AETHERXGLOBAL/execsurface/releases) · documented Linux x86_64/native `ptrace` scope; drift does not establish command success or safety |
+| [ReproCert](https://github.com/AETHERXGLOBAL/reprocert) | Independent reproducible-claim evidence product | [Release history](https://github.com/AETHERXGLOBAL/reprocert/releases) · documented certificate checks; integrity alone does not prove evidence-source truth |
 
 The products **retain separate identities, repositories, licences, support boundaries and release gates**. Any future integrated architecture is a hypothesis to qualify, not an existing service. AETHER X's other financial, operating-system and scientific initiatives remain independently governed and are not silently reclassified.
 

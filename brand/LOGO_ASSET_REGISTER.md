@@ -17,7 +17,7 @@
 ## Other references (not interchangeable)
 
 - [Website V2 Asset Migration Register](https://github.com/AETHERXGLOBAL/aether-x-global-website-v2/blob/main/docs/ASSET_MIGRATION_REGISTER.md) records the different primary corporate-logo source `logo.png`, original Git blob SHA `30917ff1b85c7ce2e5449ae66c6daa77a988a7e4`. This private-repository reference does **not** establish byte identity with the 2026-10-19 founder PNG.
-- [Organization premium banner](../profile/assets/aether-x-premium-banner.png) is an existing public illustrative banner containing a corporate mark. **It is not a substitute for the transparent standalone logo**.
+- The [organization cover](../profile/assets/foundations.webp) and [mobile composition](../profile/assets/foundations-mobile.webp) use the approved master over the Earth horizon from the company website. The [profile icon](../profile/assets/emblem.png) uses the standalone symbol on navy, following the website’s headmark crop. These display derivatives do not replace the original PNG.
 
 ## Safe process
 
