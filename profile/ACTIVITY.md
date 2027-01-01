@@ -4,13 +4,13 @@
 
 <!-- overview -->
 
-**30 Dec 2026 UTC** · Merges since 1 Sep 2026 · 39 repositories
+**1 Jan 2027 UTC** · Merges since 1 Oct 2026 · 39 repositories
 
 | Scope | Repos | Merged PRs | Releases | Stars | Forks |
 |---|---:|---:|---:|---:|---:|
-| Public | 6 | 190 | 4 | 1 | 2 |
-| Private | 33 | 454 | 1 | 0 | 0 |
-| **Total** | 39 | 644 | 5 | 1 | 2 |
+| Public | 6 | 115 | 4 | 1 | 2 |
+| Private | 33 | 341 | 1 | 0 | 0 |
+| **Total** | 39 | 456 | 5 | 1 | 2 |
 
 <!-- /overview -->
 
@@ -20,10 +20,10 @@
 
 | Month (UTC) | Merged PRs |
 |---|---:|
-| Sep 2026 | 191 |
 | Oct 2026 | 146 |
 | Nov 2026 | 144 |
-| Dec 2026 | 163 |
+| Dec 2026 | 165 |
+| Jan 2027 | 1 |
 
 <!-- /months -->
 
@@ -35,12 +35,12 @@ We count each pull request once, in the UTC month when it merged. The window cov
 
 | Repository | Merged PRs | Releases | Stars | Forks |
 |---|---:|---:|---:|---:|
-| [.github](https://github.com/AETHERXGLOBAL/.github) | 27 | 0 | 0 | 0 |
-| [aether-x-governed-intelligence](https://github.com/AETHERXGLOBAL/aether-x-governed-intelligence) | 17 | 0 | 0 | 0 |
+| [.github](https://github.com/AETHERXGLOBAL/.github) | 22 | 0 | 0 | 0 |
+| [aether-x-governed-intelligence](https://github.com/AETHERXGLOBAL/aether-x-governed-intelligence) | 5 | 0 | 0 | 0 |
 | [aether-x-open-contributions](https://github.com/AETHERXGLOBAL/aether-x-open-contributions) | 20 | 0 | 0 | 0 |
 | [datafusion-ballista](https://github.com/AETHERXGLOBAL/datafusion-ballista) | 0 | 0 | 0 | 0 |
-| [execsurface](https://github.com/AETHERXGLOBAL/execsurface) | 93 | 2 | 1 | 2 |
-| [reprocert](https://github.com/AETHERXGLOBAL/reprocert) | 33 | 2 | 0 | 0 |
+| [execsurface](https://github.com/AETHERXGLOBAL/execsurface) | 47 | 2 | 1 | 2 |
+| [reprocert](https://github.com/AETHERXGLOBAL/reprocert) | 21 | 2 | 0 | 0 |
 
 <!-- /public -->
 
