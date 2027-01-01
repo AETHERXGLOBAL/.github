@@ -4,11 +4,11 @@
 <g font-family="Arial, Liberation Sans, sans-serif"><rect x="0" y="0" width="790" height="1908" rx="25" fill="url(#bg)"/>
 <rect x="0" y="0" width="790" height="348" rx="25" fill="url(#glow)"/>
 <path d="M44 56h12l9-15 12 31 11-20h15" fill="none" stroke="#f6d292" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="125" y="65" font-size="23" fill="#f6d292" font-weight="700" text-anchor="start" letter-spacing="2">ENGINEERING ACTIVITY</text>
-<text x="746" y="65" font-size="25" fill="#b4c8df" font-weight="400" text-anchor="end" letter-spacing="0"><tspan id="vdate">30 Dec 2026</tspan></text>
+<text x="746" y="65" font-size="25" fill="#b4c8df" font-weight="400" text-anchor="end" letter-spacing="0"><tspan id="vdate">1 Jan 2027</tspan></text>
 <rect x="44" y="103" width="702" height="2" rx="0" fill="#29435f"/>
 <text x="44" y="165" font-size="24" fill="#f6d292" font-weight="700" text-anchor="start" letter-spacing="2">MERGED PRs  ·  4 MONTHS</text>
-<text x="40" y="268" font-size="88" fill="#f7f9ff" font-weight="700" text-anchor="start" letter-spacing="-3"><tspan id="vtotal">644</tspan></text>
-<text x="744" y="260" font-size="28" fill="#b4c8df" font-weight="400" text-anchor="end" letter-spacing="0"><tspan id="vmix">190 public · 454 private</tspan></text>
+<text x="40" y="268" font-size="88" fill="#f7f9ff" font-weight="700" text-anchor="start" letter-spacing="-3"><tspan id="vtotal">456</tspan></text>
+<text x="744" y="260" font-size="28" fill="#b4c8df" font-weight="400" text-anchor="end" letter-spacing="0"><tspan id="vmix">115 public · 341 private</tspan></text>
 <rect x="44" y="312" width="702" height="2" rx="0" fill="#29435f"/>
 <g transform="translate(44 376)">
 <text x="0" y="0" font-size="24" fill="#8fcaff" font-weight="700" text-anchor="start" letter-spacing="2">REPOSITORIES</text>
@@ -24,22 +24,22 @@
 <g transform="translate(44 642)">
 <text x="0" y="0" font-size="38" fill="#f7f9ff" font-weight="700" text-anchor="start" letter-spacing="-1">Monthly merges</text>
 <text x="0" y="46" font-size="26" fill="#b4c8df" font-weight="400" text-anchor="start" letter-spacing="0">All contributors  ·  Current month to date</text>
-<text x="0" y="127" font-size="27" fill="#f7f9ff" font-weight="400" text-anchor="start" letter-spacing="0"><tspan id="vM0">Sep 2026</tspan></text>
+<text x="0" y="127" font-size="27" fill="#f7f9ff" font-weight="400" text-anchor="start" letter-spacing="0"><tspan id="vM0">Oct 2026</tspan></text>
 <rect x="162" y="106" width="425" height="20" rx="10" fill="#1a304a"/>
-<rect id="bM0" width="425" x="162" y="106" height="20" fill="url(#gold)" rx="10"/>
-<text x="700" y="127" font-size="29" fill="#f6d292" font-weight="700" text-anchor="end" letter-spacing="0"><tspan id="vN0">191</tspan></text>
-<text x="0" y="208" font-size="27" fill="#f7f9ff" font-weight="400" text-anchor="start" letter-spacing="0"><tspan id="vM1">Oct 2026</tspan></text>
+<rect id="bM0" width="376" x="162" y="106" height="20" fill="url(#gold)" rx="10"/>
+<text x="700" y="127" font-size="29" fill="#f6d292" font-weight="700" text-anchor="end" letter-spacing="0"><tspan id="vN0">146</tspan></text>
+<text x="0" y="208" font-size="27" fill="#f7f9ff" font-weight="400" text-anchor="start" letter-spacing="0"><tspan id="vM1">Nov 2026</tspan></text>
 <rect x="162" y="187" width="425" height="20" rx="10" fill="#1a304a"/>
-<rect id="bM1" width="325" x="162" y="187" height="20" fill="url(#gold)" rx="10"/>
-<text x="700" y="208" font-size="29" fill="#f6d292" font-weight="700" text-anchor="end" letter-spacing="0"><tspan id="vN1">146</tspan></text>
-<text x="0" y="289" font-size="27" fill="#f7f9ff" font-weight="400" text-anchor="start" letter-spacing="0"><tspan id="vM2">Nov 2026</tspan></text>
+<rect id="bM1" width="371" x="162" y="187" height="20" fill="url(#gold)" rx="10"/>
+<text x="700" y="208" font-size="29" fill="#f6d292" font-weight="700" text-anchor="end" letter-spacing="0"><tspan id="vN1">144</tspan></text>
+<text x="0" y="289" font-size="27" fill="#f7f9ff" font-weight="400" text-anchor="start" letter-spacing="0"><tspan id="vM2">Dec 2026</tspan></text>
 <rect x="162" y="268" width="425" height="20" rx="10" fill="#1a304a"/>
-<rect id="bM2" width="320" x="162" y="268" height="20" fill="url(#gold)" rx="10"/>
-<text x="700" y="289" font-size="29" fill="#f6d292" font-weight="700" text-anchor="end" letter-spacing="0"><tspan id="vN2">144</tspan></text>
-<text x="0" y="370" font-size="27" fill="#f7f9ff" font-weight="400" text-anchor="start" letter-spacing="0"><tspan id="vM3">Dec 2026</tspan></text>
+<rect id="bM2" width="425" x="162" y="268" height="20" fill="url(#gold)" rx="10"/>
+<text x="700" y="289" font-size="29" fill="#f6d292" font-weight="700" text-anchor="end" letter-spacing="0"><tspan id="vN2">165</tspan></text>
+<text x="0" y="370" font-size="27" fill="#f7f9ff" font-weight="400" text-anchor="start" letter-spacing="0"><tspan id="vM3">Jan 2027</tspan></text>
 <rect x="162" y="349" width="425" height="20" rx="10" fill="#1a304a"/>
-<rect id="bM3" width="363" x="162" y="349" height="20" fill="url(#gold)" rx="10"/>
-<text x="700" y="370" font-size="29" fill="#f6d292" font-weight="700" text-anchor="end" letter-spacing="0"><tspan id="vN3">163</tspan></text>
+<rect id="bM3" width="3" x="162" y="349" height="20" fill="url(#gold)" rx="10"/>
+<text x="700" y="370" font-size="29" fill="#f6d292" font-weight="700" text-anchor="end" letter-spacing="0"><tspan id="vN3">1</tspan></text>
 </g>
 <rect x="44" y="1072" width="702" height="2" rx="0" fill="#29435f"/>
 <g transform="translate(44 1132)">
